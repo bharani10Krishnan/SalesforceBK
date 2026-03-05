@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2023-04-26T21:01:03 IST" name="Suite" finished-at="2023-04-26T21:02:23 IST" duration-ms="79699">
+    <groups>
+    </groups>
+    <test started-at="2023-04-26T21:01:03 IST" name="Test" finished-at="2023-04-26T21:02:23 IST" duration-ms="79699">
+      <class name="testingSalesforce.TestClass">
+        <test-method is-config="true" signature="open()[pri:0, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:00:57 IST" name="open" finished-at="2023-04-26T21:01:03 IST" duration-ms="6739" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="lOgin()[pri:1, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:01:04 IST" name="lOgin" finished-at="2023-04-26T21:01:11 IST" duration-ms="7794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lOgin -->
+        <test-method signature="hOme()[pri:2, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:01:11 IST" name="hOme" finished-at="2023-04-26T21:01:20 IST" duration-ms="9018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hOme -->
+        <test-method signature="accountNew()[pri:3, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:01:20 IST" name="accountNew" finished-at="2023-04-26T21:01:23 IST" duration-ms="2635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- accountNew -->
+        <test-method signature="accPage()[pri:4, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:01:23 IST" name="accPage" finished-at="2023-04-26T21:01:28 IST" duration-ms="4815" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- accPage -->
+        <test-method signature="oppPage()[pri:5, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:01:28 IST" name="oppPage" finished-at="2023-04-26T21:01:33 IST" duration-ms="5339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- oppPage -->
+        <test-method signature="otherDetails()[pri:6, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:01:33 IST" name="otherDetails" finished-at="2023-04-26T21:01:38 IST" duration-ms="4480" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- otherDetails -->
+        <test-method signature="productChoose()[pri:7, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:01:38 IST" name="productChoose" finished-at="2023-04-26T21:01:39 IST" duration-ms="1155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productChoose -->
+        <test-method signature="filter()[pri:8, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:01:39 IST" name="filter" finished-at="2023-04-26T21:01:43 IST" duration-ms="4379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- filter -->
+        <test-method signature="contactRole()[pri:9, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:01:43 IST" name="contactRole" finished-at="2023-04-26T21:01:45 IST" duration-ms="2301" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- contactRole -->
+        <test-method signature="activitesTask()[pri:10, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:01:45 IST" name="activitesTask" finished-at="2023-04-26T21:01:50 IST" duration-ms="4709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- activitesTask -->
+        <test-method signature="activityEvent()[pri:11, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:01:50 IST" name="activityEvent" finished-at="2023-04-26T21:01:54 IST" duration-ms="3400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- activityEvent -->
+        <test-method signature="newAttachment()[pri:12, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:01:54 IST" name="newAttachment" finished-at="2023-04-26T21:02:06 IST" duration-ms="12479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- newAttachment -->
+        <test-method signature="oppEdits()[pri:13, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:02:06 IST" name="oppEdits" finished-at="2023-04-26T21:02:16 IST" duration-ms="9618" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- oppEdits -->
+        <test-method signature="verifyTheErrorMsgAppear()[pri:14, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:02:16 IST" name="verifyTheErrorMsgAppear" finished-at="2023-04-26T21:02:23 IST" duration-ms="7483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTheErrorMsgAppear -->
+        <test-method is-config="true" signature="close()[pri:0, instance:testingSalesforce.TestClass@42a48628]" started-at="2023-04-26T21:02:23 IST" name="close" finished-at="2023-04-26T21:02:24 IST" duration-ms="451" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- testingSalesforce.TestClass -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
